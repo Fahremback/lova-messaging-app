@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00A884</color>
+    <color name="primary_dark">#008069</color>
+    <color name="primary_variant">#025144</color>
+    <color name="secondary">#34B7F1</color>
+    <color name="accent">#25D366</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_dark">#111B21</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1F2C34</color>
+    <color name="surface_variant_light">#F0F2F5</color>
+    <color name="surface_variant_dark">#233138</color>
+    
+    <!-- Chat Bubble Colors -->
+    <color name="bubble_out_light">#D9FDD3</color>
+    <color name="bubble_out_dark">#005C4B</color>
+    <color name="bubble_in_light">#FFFFFF</color>
+    <color name="bubble_in_dark">#1F2C34</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#111B21</color>
+    <color name="text_primary_dark">#E9EDEF</color>
+    <color name="text_secondary_light">#667781</color>
+    <color name="text_secondary_dark">#8696A0</color>
+    
+    <!-- Status Colors -->
+    <color name="online">#25D366</color>
+    <color name="read_tick">#53BDEB</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    
+    <!-- Splash -->
+    <color name="splash_background">#00A884</color>
+</resources>

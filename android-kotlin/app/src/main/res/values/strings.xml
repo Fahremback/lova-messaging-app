@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LOVA</string>
+    
+    <!-- Notification Channels -->
+    <string name="channel_messages">Mensagens</string>
+    <string name="channel_messages_desc">Notificações de novas mensagens</string>
+    <string name="channel_calls">Chamadas</string>
+    <string name="channel_calls_desc">Notificações de chamadas de voz e vídeo</string>
+    <string name="channel_general">Geral</string>
+    <string name="channel_general_desc">Notificações gerais do app</string>
+    
+    <!-- Auth -->
+    <string name="login_welcome">Bem-vindo ao LOVA</string>
+    <string name="login_subtitle">Conecte-se com segurança</string>
+    <string name="email">E-mail</string>
+    <string name="email_placeholder">seu@email.com</string>
+    <string name="password">Senha</string>
+    <string name="password_placeholder">••••••••</string>
+    <string name="login_button">Entrar</string>
+    <string name="no_account">Não tem uma conta?</string>
+    <string name="register_link">Criar conta</string>
+    <string name="register_title">Criar Conta</string>
+    <string name="register_subtitle">Preencha os dados abaixo</string>
+    <string name="name">Nome</string>
+    <string name="name_placeholder">Seu nome completo</string>
+    <string name="confirm_password">Confirmar Senha</string>
+    <string name="confirm_password_placeholder">Repita a senha</string>
+    <string name="min_password">Mínimo 6 caracteres</string>
+    <string name="register_button">Criar Conta</string>
+    <string name="has_account">Já tem uma conta?</string>
+    <string name="login_link">Faça login</string>
+    <string name="registering">Criando conta…</string>
+    <string name="success_title">Conta criada com sucesso!</string>
+    <string name="redirecting">Redirecionando para o login…</string>
+    
+    <!-- Errors -->
+    <string name="error_password_mismatch">As senhas não coincidem.</string>
+    <string name="error_password_length">A senha deve ter no mínimo 6 caracteres.</string>
+    <string name="error_generic_register">Ocorreu um erro ao tentar criar a conta.</string>
+    <string name="error_generic_login">Ocorreu um erro ao tentar fazer login.</string>
+    <string name="error_invalid_email">E-mail inválido.</string>
+    <string name="error_empty_fields">Preencha todos os campos.</string>
+    <string name="error_connection">Erro de conexão. Verifique sua internet.</string>
+    
+    <!-- Chat -->
+    <string name="search_placeholder">Pesquisar ou começar uma nova conversa</string>
+    <string name="chats">Conversas</string>
+    <string name="calls">Chamadas</string>
+    <string name="status">Status</string>
+    <string name="typing">digitando…</string>
+    <string name="online">online</string>
+    <string name="offline">offline</string>
+    <string name="message_placeholder">Mensagem</string>
+    <string name="today">Hoje</string>
+    <string name="yesterday">Ontem</string>
+    <string name="no_chats">Nenhuma conversa encontrada</string>
+    <string name="no_contacts">Nenhum contato encontrado</string>
+    <string name="encrypted">Protegida com criptografia de ponta a ponta</string>
+    <string name="new_community">Nova comunidade</string>
+    <string name="new_group">Novo grupo</string>
+    <string name="starred_messages">Mensagens favoritas</string>
+    <string name="select_chats">Selecionar conversas</string>
+    <string name="mark_all_read">Marcar tudo como lido</string>
+    
+    <!-- Attachments -->
+    <string name="attach_document">Documento</string>
+    <string name="attach_camera">Câmera</string>
+    <string name="attach_gallery">Galeria</string>
+    <string name="attach_audio">Áudio</string>
+    <string name="attach_contact">Contato</string>
+    <string name="attach_location">Localização</string>
+    <string name="attach_poll">Enquete</string>
+    <string name="attach_sticker">Figurinha</string>
+    
+    <!-- Message Actions -->
+    <string name="reply">Responder</string>
+    <string name="copy">Copiar</string>
+    <string name="star">Favoritar</string>
+    <string name="unstar">Desfavoritar</string>
+    <string name="delete">Apagar</string>
+    <string name="delete_for_me">Apagar para mim</string>
+    <string name="delete_for_everyone">Apagar para todos</string>
+    <string name="cancel">Cancelar</string>
+    <string name="contact_info">Dados do contato</string>
+    <string name="select_messages">Selecionar mensagens</string>
+    <string name="disappearing_messages">Mensagens temporárias</string>
+    <string name="clear_chat">Limpar conversa</string>
+    <string name="block">Bloquear</string>
+    <string name="report">Denunciar</string>
+    <string name="search_in_chat">Pesquisar</string>
+    
+    <!-- Calls -->
+    <string name="incoming_call">Chamada recebida</string>
+    <string name="incoming_video_call">Chamada de vídeo recebida</string>
+    <string name="incoming_voice_call">Chamada de voz recebida</string>
+    <string name="outgoing_call">Chamando…</string>
+    <string name="ringing">Chamando…</string>
+    <string name="video_call">Chamada de vídeo</string>
+    <string name="voice_call">Chamada de voz</string>
+    <string name="end_call">Encerrar</string>
+    <string name="accept">Atender</string>
+    <string name="decline">Recusar</string>
+    <string name="screen_share">Compartilhar tela</string>
+    <string name="stop_share">Parar compartilhamento</string>
+    <string name="microphone">Microfone</string>
+    <string name="camera">Câmera</string>
+    <string name="speaker">Alto-falante</string>
+    <string name="no_calls">Nenhuma chamada</string>
+    <string name="no_calls_desc">As chamadas que você fizer e receber aparecerão aqui.</string>
+    <string name="call_raise_hand">Levantar a mão</string>
+    <string name="call_shared_media">Mídia Compartilhada</string>
+    
+    <!-- Settings -->
+    <string name="settings">Configurações</string>
+    <string name="profile">Perfil</string>
+    <string name="account">Conta</string>
+    <string name="privacy">Privacidade</string>
+    <string name="notifications">Notificações</string>
+    <string name="storage">Armazenamento e dados</string>
+    <string name="help">Ajuda</string>
+    <string name="language">Idioma</string>
+    <string name="theme">Tema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="theme_system">Automático (sistema)</string>
+    <string name="logout">Sair</string>
+    <string name="about">Recado</string>
+    <string name="your_name">Seu nome</string>
+    <string name="change_photo">Mudar foto de perfil</string>
+    
+    <string name="settings_privacy_last_seen">Visto por último e online</string>
+    <string name="settings_privacy_profile_photo">Foto de perfil</string>
+    <string name="settings_privacy_about">Recado</string>
+    <string name="settings_privacy_read_receipts">Confirmação de leitura</string>
+    <string name="settings_privacy_default_message_timer">Duração padrão</string>
+    <string name="settings_privacy_groups">Grupos</string>
+    <string name="settings_privacy_live_location">Localização em tempo real</string>
+    <string name="settings_privacy_blocked">Bloqueados</string>
+    <string name="settings_privacy_everyone">Todos</string>
+    <string name="settings_privacy_my_contacts">Meus contatos</string>
+    <string name="settings_privacy_nobody">Ninguém</string>
+    <string name="settings_privacy_read_receipts_desc">Se desativadas, você não poderá ver nem enviar confirmações de leitura.</string>
+    
+    <!-- Common -->
+    <string name="save">Salvar</string>
+    <string name="edit">Editar</string>
+    <string name="close">Fechar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="loading">Carregando…</string>
+    <string name="retry">Tentar novamente</string>
+</resources>

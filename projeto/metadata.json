@@ -1,0 +1,7 @@
+{
+  "name": "WhatsAI Clone",
+  "description": "A fully functional WhatsApp clone interface powered by Gemini. Chat with AI personas that simulate real contacts with dynamic responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
